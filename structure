@@ -1,0 +1,66 @@
+
+battery-multiscale-modelling/
+│
+├── README.md
+├── requirements.txt
+├── LICENSE
+│
+├── structures/
+│   ├── electrode_builder.py
+│   ├── electrolyte_builder.py
+│   ├── crystal_structure.py
+│   ├── supercell_generator.py
+│   └── interface_builder.py
+│
+├── dft/
+│   ├── geometry_optimization.py
+│   ├── formation_energy.py
+│   ├── voltage_calculation.py
+│   ├── electronic_structure.py
+│   ├── dos_analysis.py
+│   └── defect_formation.py
+│
+├── diffusion/
+│   ├── lithium_diffusion.py
+│   ├── sodium_diffusion.py
+│   ├── migration_barrier.py
+│   └── ionic_conductivity.py
+│
+├── molecular_dynamics/
+│   ├── aimd_simulation.py
+│   ├── classical_md.py
+│   ├── thermal_stability.py
+│   └── diffusion_analysis.py
+│
+├── interface_modelling/
+│   ├── sei_generation.py
+│   ├── electrode_electrolyte.py
+│   ├── interfacial_reactions.py
+│   └── decomposition_analysis.py
+│
+├── reaxff/
+│   ├── reaxff_input_generator.py
+│   ├── battery_degradation.py
+│   └── bond_analysis.py
+│
+├── machine_learning/
+│   ├── mace_training.py
+│   ├── m3gnet_workflow.py
+│   ├── active_learning.py
+│   └── potential_validation.py
+│
+├── electrochemistry/
+│   ├── open_circuit_voltage.py
+│   ├── capacity_calculation.py
+│   └── voltage_profile.py
+│
+├── analysis/
+│   ├── rdf_analysis.py
+│   ├── msd_analysis.py
+│   ├── charge_density.py
+│   └── visualization.py
+│
+├── input/
+│   └── pseudopotentials/
+│
+└── output/
